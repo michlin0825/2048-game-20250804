@@ -2,6 +2,12 @@
 
 A fully-featured implementation of the popular 2048 sliding puzzle game built with HTML5, CSS3, and JavaScript.
 
+## 📸 Screenshot
+
+![2048 Game in Action](screenshot/2048_screenshot.png)
+
+*The 2048 game featuring smooth animations, multiple themes, and an intuitive interface*
+
 ## 🎮 How to Play
 
 - **Objective**: Combine numbered tiles to reach the **2048** tile!

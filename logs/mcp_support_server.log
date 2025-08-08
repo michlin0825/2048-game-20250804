@@ -1,0 +1,5 @@
+2025-08-08 12:32:52.468 | INFO     | awslabs.aws_support_mcp_server.server:main:704 | 8429756608:54183 | {'diagnostics': True} - AWS Support MCP Server starting up. Log file: /Users/mba/Desktop/TFC_NGDE/ngde_sandbox_projects/2048-game/logs/mcp_support_server.log
+2025-08-08 12:32:52.468 | INFO     | awslabs.aws_support_mcp_server.server:main:706 | 8429756608:54183 | {'diagnostics': True} - Debug mode: True
+2025-08-08 12:32:52.468 | DEBUG    | awslabs.aws_support_mcp_server.server:main:710 | 8429756608:54183 | {'diagnostics': True} - Enabling detailed performance tracking and error monitoring
+2025-08-08 12:32:52.468 | DEBUG    | awslabs.aws_support_mcp_server.server:main:715 | 8429756608:54183 | {'diagnostics': True} - Starting awslabs_support_mcp_server MCP server
+2025-08-08 12:32:52.469 | INFO     | awslabs.aws_support_mcp_server.server:main:718 | 8429756608:54183 | {'diagnostics': True} - Starting AWS Support MCP Server with stdio transport
